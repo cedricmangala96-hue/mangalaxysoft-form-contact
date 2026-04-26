@@ -1,0 +1,547 @@
+
+/*  import google fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Ubuntu:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Playwrite+NZ+Guides&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+
+:root {
+    --main-color: rgb(20, 213, 220);
+    --white: #fff;
+}
+body{
+    width: 100%;
+}
+
+.ma-section-pro{
+    position:static;
+    height: 18vh;
+    background: deepskyblue ;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.softtt{
+    color: orange;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.ma-section-pro img{
+    margin-left: 800px;
+    border-radius: 50%;
+    margin-top: 40px;
+}
+ h1{
+    margin-top: 101px;
+    margin-left: -20px;
+    text-align: center;
+    color: deepskyblue;
+    font-size: 20px;
+    font-family: 'jakarta plus', sans-serif;
+}
+
+form{
+    width: 40%;
+    margin-left: 550px;
+    display: block;
+    position: relative;
+    padding: 50px;
+    margin-top: 20px;
+    border-radius: 20px;
+    background: deepskyblue;
+    margin-bottom: 25px;
+}
+
+.icon {
+    position: relative;
+    margin-left: 80px;
+    margin-top: -50px;
+    transform: translateY(-150%);
+    color: deepskyblue;
+    font-size: 30px;
+}
+
+
+input{
+    cursor: pointer;
+    border: 5px solid deepskyblue;
+    border-radius: 30px;
+    text-align: center;
+    display: block;
+    margin-top: 5px;
+    margin-left: 25px;
+    padding: 30px 200px;
+    
+    font-size: 15px;
+    font-family: 'jakarta plus',sans-serif;
+    color: deepskyblue;
+}
+input:hover{
+    margin-left: 0;
+    border: 10px solid deepskyblue;
+    box-shadow: 0. 5rem 1rem rgb(49, 49, 49);
+    box-shadow: 0 .5rem 3rem rgb(49, 49, 49);
+    transition: 0.3s, transform 0.2s;
+
+}
+textarea{
+    cursor: pointer;
+    border: 5px solid deepskyblue;
+    border-radius: 30px;
+    display: block;
+    margin-top: 5px;
+    margin-left: 25px;
+    padding: 25px 190px;
+    font-size: 15px;
+    font-family: 'jakarta plus',sans-serif;
+    color: deepskyblue;
+}
+textarea:hover{
+    margin-left: 0;
+    border: 10px solid deepskyblue;
+    box-shadow: 0. 5rem 1rem rgb(49, 49, 49);
+    box-shadow: 0 .5rem 3rem rgb(49, 49, 49);
+    transition: 0.3s, transform 0.2s;
+}
+button{
+    cursor: pointer;
+    display: block;
+    margin-top: 20px;
+    font-size: 20px;
+    border-radius: 20px;
+    font-family: 'jakarta plus',sans-serif;
+    margin-left: 27px;
+    padding: 30px 175px;
+    border: 7px solid white;
+    color: white;
+    background: orangered;
+    transition: 0.3s, transform 0.2s;
+  
+}
+button:hover{
+    margin-top: 35px;
+    box-shadow: 0. 5rem 1rem rgb(49, 49, 49);
+    box-shadow: 0 .5rem 3rem rgb(49, 49, 49);
+    border: 7px solid white;
+    color: white;
+    background: orangered;
+    transition: 0.3s, transform 0.2s;
+   
+}
+footer{
+    background: black;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 10px;
+}
+span{
+    font-size: 15px;
+    font-weight: bold;
+    color: deepskyblue;
+
+}
+
+/* responsive 1er ppint*/
+@media (max-width: 991px) {
+
+.ma-section-pro{
+    position:static;
+    height: 18vh;
+    background: deepskyblue ;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.ma-section-pro img{
+    width: 180px;
+    height: auto;
+    margin-left: 120px;
+    border-radius: 50%;
+    margin-top: 50px;
+}
+ h1{
+    margin-top: 90px;
+    margin-left: 0;
+    text-align: center;
+    color: deepskyblue;
+    font-family: 'jakarta plus', sans-serif;
+}
+
+form{
+    width: 100%;
+    margin-left: 0;
+    display: block;
+    position: relative;
+    margin-top: 0;
+    border-radius: 20px;
+    background: none;
+    margin-bottom: 0;
+}
+
+.icon {
+    position: relative;
+    margin-left: 30px;
+    margin-top: -50px;
+    transform: translateY(-150%);
+    color: deepskyblue;
+    font-size: 30px;
+}
+
+
+input{
+    cursor: pointer;
+    border: 5px solid deepskyblue;
+    border-radius: 30px;
+    text-align: center;
+    display: block;
+    margin-top: 5px;
+    margin-left: -8px;
+    padding: 25px 70px;
+    
+    font-size: 15px;
+    font-family: 'jakarta plus',sans-serif;
+    color: deepskyblue;
+}
+input:hover{
+    margin-left: 0;
+    border: 10px solid deepskyblue;
+    box-shadow: 0. 5rem 1rem rgb(49, 49, 49);
+    box-shadow: 0 .5rem 3rem rgb(49, 49, 49);
+    transition: 0.3s, transform 0.2s;
+
+}
+textarea{
+    cursor: pointer;
+    border: 5px solid deepskyblue;
+    border-radius: 30px;
+    display: block;
+    margin-top: 5px;
+    margin-left: -8px;
+    padding: 20px 68px;
+    font-size: 15px;
+    font-family: 'jakarta plus',sans-serif;
+    color: deepskyblue;
+}
+textarea:hover{
+    margin-left: 0;
+    border: 10px solid deepskyblue;
+    box-shadow: 0. 5rem 1rem rgb(49, 49, 49);
+    box-shadow: 0 .5rem 3rem rgb(49, 49, 49);
+    transition: 0.3s, transform 0.2s;
+}
+button{
+    cursor: pointer;
+    display: block;
+    margin-top: 0;
+    font-size: 18px;
+    border-radius: 20px;
+    font-family: 'jakarta plus',sans-serif;
+    margin-left: -8px;
+    padding: 20px 60px;
+    border: 7px solid gray;
+    color: white;
+    background: orangered;
+    transition: 0.3s, transform 0.2s;
+}
+button:hover{
+    margin-left: 0;
+    box-shadow: 0. 5rem 1rem rgb(49, 49, 49);
+    box-shadow: 0 .5rem 3rem rgb(49, 49, 49);
+    border: 7px solid white;
+    color: white;
+    background: orangered;
+    transition: 0.3s, transform 0.2s;
+   
+}
+footer{
+    background: black;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 12px;
+}
+span{
+    font-size: 15px;
+    font-weight: bold;
+    color: deepskyblue;
+}
+
+}
+
+/*partie responsive pour toute la page (formulaire)*/
+@media (width: 412px) {
+    footer{
+        margin-top: 50px;
+    }  
+}
+@media (width: 360px) {
+
+    input{
+         padding: 25px 50px;
+    }
+    textarea{
+         padding: 25px 50px;
+    }
+    button{
+        padding: 18px 60px;
+        font-size: 15px;
+        margin-left: 10px;
+        
+    }
+    .ma-section-pro img{
+        margin-left: 90px;
+    }
+    .icon{
+        font-size: 25px;
+    }
+}
+@media (width: 375px) {
+    input{
+        padding: 18px 50px;
+    }
+      textarea{
+        padding: 15px 50px;
+    }
+      button{
+        padding: 15px 50px;
+    }
+      .icon{
+        font-size: 20px;
+    }
+    .ma-section-pro img{
+        margin-left: 95px;
+    } 
+}
+@media (width: 393px) {
+    input{
+        margin-left: -15px;
+    }
+    textarea{
+        margin-left: -15px;
+    } 
+}
+@media (width: 820px) {
+     form{
+        margin-top: 50px;
+    }
+    input{
+        margin-left: 200px;
+    }
+    textarea{
+        margin-left: 200px;
+    }
+    button{
+        margin-left: 200px;
+    }
+    .icon{
+        margin-left: 230px;
+        font-size: 25px;
+    }
+    .ma-section-pro img{
+        margin-left: 320px;
+    }
+     .ma-section-pro{
+        height: 13vh;
+    }
+    footer{
+        margin-top: 400px;
+    }
+}
+
+@media (width: 744px){
+    form{
+        margin-top: 50px;
+    }
+        input{
+        margin-left: 170px;
+    }
+    textarea{
+        margin-left: 170px;
+    }
+    button{
+        margin-left: 170px;
+    }
+    .icon{
+        margin-left: 200px;
+        font-size: 25px;
+    }
+    .ma-section-pro img{
+        margin-left: 280px;
+    }
+     .ma-section-pro{
+        height: 13vh;
+    }
+       footer{
+        margin-top: 330px;
+    }
+}
+
+@media (width: 712px){
+     form{
+        margin-top: 50px;
+    }
+        input{
+        margin-left: 150px;
+    }
+    textarea{
+        margin-left: 150px;
+    }
+    button{
+        margin-left: 150px;
+    }
+    .icon{
+        margin-left: 200px;
+        font-size: 25px;
+    }
+    .ma-section-pro img{
+        margin-left: 260px;
+    }
+     .ma-section-pro{
+        height: 13vh;
+    }
+       footer{
+        margin-top: 330px;
+    }
+}
+@media (width: 800px) {
+    footer{
+        margin-top: 500px;
+    }
+    input{
+        margin-left: 200px;
+    }
+    textarea{
+        margin-left: 200px;
+    }
+    .icon{
+        margin-left: 240px;
+    }
+    button{
+        margin-left: 200px;
+    }
+    .ma-section-pro img{
+        margin-left: 300px;
+    }
+    .ma-section-pro{
+        height: 12vh;
+    }
+}
+@media (width: 834px) {
+    input{
+        margin-left: 200px;
+    }
+    textarea{
+        margin-left: 200px;
+    }
+    .icon{
+        margin-left: 240px;
+    }
+    button{
+        margin-left: 200px;
+    }
+    footer{
+        margin-top: 500px;
+    }
+    .ma-section-pro {
+        height: 12vh;
+    }
+    .ma-section-pro img{
+        margin-left: 330px;
+    }
+    
+}
+@media (width: 1440px) {
+    .ma-section-pro img{
+        margin-left: 0;
+        margin-left: 600px;
+    }
+   form{
+        margin-left: 435px;
+   }
+   input{
+    margin-left: -15px;
+    padding: 20px 160px;
+   }
+   textarea{
+    margin-left: -15px;
+    padding: 20px 150px;
+   }
+   button{
+    margin-left: -17px;
+    padding: 20px 135px;
+   }
+}
+@media (width: 768px) {
+    .ma-section-pro img{
+        margin-left: 300px;
+        width: 120px;
+        height: auto;
+    }
+    h1{
+        margin-left: -40px;
+    }
+    input{
+        margin-left: 150px;
+    }
+    textarea{
+        margin-left: 150px;
+    }
+    .icon{
+        margin-left: 180px;
+    }
+    button{
+        margin-left: 150px;
+    }
+}
+@media (width: 1280px) {
+        .ma-section-pro img{
+        width: 200px;
+        height: auto;
+        margin-left: 0;
+        margin-left: 550px;
+    }
+    h1{
+        margin-left: 20px;
+    }
+    .icon{
+        margin-left: 20px;
+        font-size: 22px;
+    }
+   form{
+        margin-left: 400px;
+   }
+   input{
+    margin-left: -15px;
+    padding: 17px 125px;
+   }
+   textarea{
+    margin-left: -15px;
+    padding: 17px 125px;
+   }
+   button{
+    margin-left: -17px;
+    padding: 17px 125px;
+   }
+    footer{
+        margin-top: 100px;
+    }   
+}
+
+
+
+
+
+
+
